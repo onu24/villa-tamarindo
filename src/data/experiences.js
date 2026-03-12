@@ -1,6 +1,6 @@
 export const experiences = [
   {
-    id: 1,
+    id: 'surfing',
     name: 'Surfing & Water Sports',
     category: 'Adventure',
     description:
@@ -10,7 +10,7 @@ export const experiences = [
     buttonText: 'Book Now',
   },
   {
-    id: 2,
+    id: 'jungle',
     name: 'Jungle Adventure',
     category: 'Nature',
     description:
@@ -20,7 +20,7 @@ export const experiences = [
     buttonText: 'Learn More',
   },
   {
-    id: 3,
+    id: 'beach',
     name: 'Pristine Beach Days',
     category: 'Relaxation',
     description:
@@ -30,7 +30,7 @@ export const experiences = [
     buttonText: 'Learn More',
   },
   {
-    id: 4,
+    id: 'chef',
     name: 'Private Chef & Fine Dining',
     category: 'Culinary',
     description:
@@ -40,7 +40,7 @@ export const experiences = [
     buttonText: 'Book Chef',
   },
   {
-    id: 5,
+    id: 'wellness',
     name: 'Wellness & Spa',
     category: 'Wellness',
     description:
@@ -50,7 +50,7 @@ export const experiences = [
     buttonText: 'Book Session',
   },
   {
-    id: 6,
+    id: 'culture',
     name: 'Cultural & Nature Tours',
     category: 'Culture',
     description:
@@ -60,7 +60,7 @@ export const experiences = [
     buttonText: 'Learn More',
   },
   {
-    id: 7,
+    id: 'fishing',
     name: 'Sport Fishing',
     category: 'Adventure',
     description:
@@ -70,7 +70,7 @@ export const experiences = [
     buttonText: 'Book Charter',
   },
   {
-    id: 8,
+    id: 'catamaran',
     name: 'Sunset Catamaran',
     category: 'Romantic',
     description:

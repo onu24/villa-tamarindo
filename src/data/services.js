@@ -1,6 +1,6 @@
 export const services = [
   {
-    id: 1,
+    id: 'concierge',
     name: 'Concierge Services',
     tagline: '24/7 personal assistance for every need',
     image: 'https://images.unsplash.com/photo-1566073771259-6a8506099945?w=800&q=80',
@@ -17,7 +17,7 @@ export const services = [
     color: '#1c2620',
   },
   {
-    id: 2,
+    id: 'chef',
     name: 'Private Chef & Dining',
     tagline: 'Gourmet experiences in your private villa',
     image: 'https://images.unsplash.com/photo-1577219491135-ce391730fb2c?w=800&q=80',
@@ -34,7 +34,7 @@ export const services = [
     color: '#c9a978',
   },
   {
-    id: 3,
+    id: 'spa',
     name: 'Spa & Wellness',
     tagline: 'Holistic healing in a tropical paradise',
     image: 'https://images.unsplash.com/photo-1519823551278-64ac92734fb1?w=800&q=80',
@@ -51,7 +51,7 @@ export const services = [
     color: '#1c2620',
   },
   {
-    id: 4,
+    id: 'transport',
     name: 'Transport & Tours',
     tagline: 'Explore Costa Rica in absolute comfort',
     image: 'https://images.unsplash.com/photo-1614026480209-cd9934144671?w=800&q=80',
@@ -71,36 +71,42 @@ export const services = [
 
 export const additionalServices = [
   {
+    id: 'laundry',
     name: 'Housekeeping & Laundry',
     description: 'Daily villa housekeeping and laundry service included. Premium linens changed every 3 days.',
     availability: 'Daily, 9am – 1pm',
     icon: 'Shirt',
   },
   {
+    id: 'babysitting',
     name: 'Childcare & Babysitting',
     description: 'Certified, background-checked childcare professionals available on request.',
     availability: 'On request, 24 hour notice',
     icon: 'Baby',
   },
   {
+    id: 'pet',
     name: 'Pet Care',
     description: 'Professional pet-sitting, walking, and grooming services for your furry companions.',
     availability: 'On request',
     icon: 'PawPrint',
   },
   {
+    id: 'security',
     name: 'Security & Safety',
     description: 'Discreet 24/7 security personnel and gated estate access for complete peace of mind.',
     availability: 'Continuous',
     icon: 'Shield',
   },
   {
+    id: 'it',
     name: 'Smart Home Tech',
     description: 'Full tech support for villa automation, entertainment systems, and connectivity.',
     availability: 'On demand, 8am – 10pm',
     icon: 'Wifi',
   },
   {
+    id: 'repair',
     name: 'Maintenance & Repairs',
     description: 'Rapid response maintenance team for any villa issue, ensuring zero disruption to your stay.',
     availability: 'On call, 24/7',
@@ -110,6 +116,7 @@ export const additionalServices = [
 
 export const packages = [
   {
+    id: 'discover',
     name: 'Essential',
     price: 'Included',
     description: 'The perfect foundation for a seamless and comfortable villa stay.',
@@ -125,6 +132,7 @@ export const packages = [
     highlighted: false,
   },
   {
+    id: 'puraVida',
     name: 'Luxury',
     price: 'From $500/day',
     description: 'Elevate your experience with our most popular curated selection of services.',
@@ -140,6 +148,7 @@ export const packages = [
     highlighted: true,
   },
   {
+    id: 'zen',
     name: 'Premium',
     price: 'From $1,200/day',
     description: 'The ultimate all-inclusive experience, curated for the most discerning travellers.',
