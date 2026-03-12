@@ -1,0 +1,552 @@
+/* ========================================================
+   VILLA DETAIL PAGE
+   ======================================================== */
+
+/* -- Hero -- */
+.villa-hero {
+  position: relative;
+  height: 100vh;
+  min-height: 600px;
+  display: flex;
+  align-items: stretch;
+  overflow: hidden;
+}
+
+.villa-hero-img {
+  width: 65%;
+  height: 100%;
+  flex-shrink: 0;
+}
+
+.villa-hero-img img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.villa-specs-overlay {
+  flex: 1;
+  background: var(--color-primary);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 3rem 2.5rem;
+}
+
+.villa-specs-box {
+  width: 100%;
+  max-width: 380px;
+  color: var(--color-secondary);
+}
+
+.villa-specs-box h1 {
+  font-size: clamp(2.2rem, 3.5vw, 3.5rem);
+  font-weight: 300;
+  color: #fff;
+  line-height: 1.1;
+  margin-bottom: 0.5rem;
+}
+
+.villa-tagline {
+  font-size: 0.85rem;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  color: var(--color-accent);
+  margin-bottom: 2rem;
+}
+
+.specs-divider {
+  width: 48px;
+  height: 1px;
+  background: var(--color-accent);
+  margin-bottom: 2rem;
+}
+
+.specs-list {
+  list-style: none;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1.5rem 1rem;
+  margin-bottom: 2.5rem;
+}
+
+.spec-value {
+  display: block;
+  font-size: 1.6rem;
+  font-family: var(--font-primary);
+  font-weight: 300;
+  color: var(--color-accent);
+  line-height: 1;
+}
+
+.spec-label {
+  font-size: 0.7rem;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  color: rgba(255,255,255,0.5);
+}
+
+.btn-gold {
+  display: inline-flex;
+  align-items: center;
+  padding: 1rem 2rem;
+  font-family: var(--font-primary);
+  font-size: 0.85rem;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  background: var(--color-accent);
+  color: var(--color-primary);
+  border: 1px solid var(--color-accent);
+  transition: var(--transition-smooth);
+  font-weight: 500;
+}
+
+.btn-gold:hover {
+  background: transparent;
+  color: var(--color-accent);
+}
+
+/* -- Sections Common -- */
+.Villa-detail-section {
+  padding: var(--space-xl) 0;
+}
+
+.section-num {
+  font-size: 0.7rem;
+  letter-spacing: 3px;
+  color: var(--color-accent);
+  text-transform: uppercase;
+  display: block;
+  margin-bottom: 0.75rem;
+}
+
+.section-header {
+  margin-bottom: 1.5rem;
+}
+
+.section-header h2 {
+  font-size: clamp(1.6rem, 3vw, 2.8rem);
+  font-weight: 300;
+  color: var(--color-primary);
+}
+
+.section-body-text {
+  max-width: 720px;
+  color: #555;
+  line-height: 1.85;
+  font-size: 1.05rem;
+  margin-bottom: 2rem;
+}
+
+.section-highlight {
+  font-family: var(--font-primary);
+  font-size: 1.1rem;
+  color: var(--color-primary);
+  letter-spacing: 1px;
+  border-left: 3px solid var(--color-accent);
+  padding-left: 1rem;
+  margin-bottom: 2rem;
+}
+
+/* -- Image Grids -- */
+.section-image-grid {
+  display: grid;
+  gap: 1rem;
+}
+
+.section-image-grid.grid {
+  grid-template-columns: 2fr 1fr;
+  grid-template-rows: auto auto;
+}
+
+.section-image-grid.grid-3 {
+  grid-template-columns: repeat(3, 1fr);
+}
+
+.section-image-grid .main-img {
+  grid-column: 1;
+  grid-row: 1 / 3;
+}
+
+.section-image-grid .sub-img {
+  grid-column: 2;
+}
+
+.section-image-grid img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  min-height: 220px;
+}
+
+.section-image-grid.grid .main-img img {
+  min-height: 480px;
+}
+
+/* -- Two-column sections -- */
+.villa-two-col {
+  padding: var(--space-xl) 0;
+}
+
+.two-col-inner {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 5rem;
+  align-items: center;
+}
+
+.villa-two-col.reversed .two-col-inner {
+  direction: rtl;
+}
+
+.villa-two-col.reversed .two-col-inner > * {
+  direction: ltr;
+}
+
+.two-col-text h2 {
+  font-size: clamp(1.6rem, 2.5vw, 2.5rem);
+  font-weight: 300;
+  margin-bottom: 1.5rem;
+  color: var(--color-primary);
+}
+
+.two-col-text p {
+  color: #555;
+  line-height: 1.85;
+  margin-bottom: 1.5rem;
+}
+
+.two-col-img {
+  overflow: hidden;
+  aspect-ratio: 3/4;
+}
+
+.two-col-img img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.8s cubic-bezier(0.25,1,0.5,1);
+}
+
+.two-col-img:hover img {
+  transform: scale(1.03);
+}
+
+/* -- Amenities -- */
+.section-header-center {
+  text-align: center;
+  margin-bottom: 3rem;
+}
+
+.section-header-center h2 {
+  font-size: clamp(1.8rem, 3vw, 3rem);
+  font-weight: 300;
+}
+
+.overline {
+  font-size: 0.7rem;
+  letter-spacing: 4px;
+  text-transform: uppercase;
+  color: var(--color-accent);
+  display: block;
+  margin-bottom: 0.5rem;
+}
+
+.amenities-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 1px;
+  background: rgba(0,0,0,0.08);
+  border: 1px solid rgba(0,0,0,0.08);
+}
+
+.amenity-item {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 1.25rem 1.5rem;
+  background: var(--color-secondary);
+  font-size: 0.9rem;
+  color: var(--color-primary);
+  transition: background 0.3s;
+}
+
+.amenity-item:hover {
+  background: #eae6df;
+}
+
+.amenity-item svg {
+  color: var(--color-accent);
+  flex-shrink: 0;
+}
+
+/* -- Testimonials -- */
+.villa-testimonials {
+  background: var(--color-primary);
+  padding: var(--space-xl) 0;
+}
+
+.villa-testimonials .section-header-center h2,
+.villa-testimonials .overline {
+  color: #fff;
+}
+
+.testimonials-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1.5rem;
+}
+
+.testimonial-card {
+  background: rgba(255,255,255,0.06);
+  border: 1px solid rgba(255,255,255,0.1);
+  padding: 2.5rem;
+  transition: background 0.3s;
+}
+
+.testimonial-card:hover {
+  background: rgba(255,255,255,0.1);
+}
+
+.testimonial-stars {
+  display: flex;
+  gap: 3px;
+  margin-bottom: 1.25rem;
+}
+
+.testimonial-card blockquote {
+  color: rgba(255,255,255,0.85);
+  font-size: 1rem;
+  line-height: 1.8;
+  font-style: italic;
+  margin-bottom: 1.5rem;
+}
+
+.testimonial-author {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+}
+
+.author-name {
+  color: var(--color-accent);
+  font-family: var(--font-primary);
+  font-size: 0.95rem;
+  letter-spacing: 1px;
+}
+
+.author-location {
+  font-size: 0.75rem;
+  color: rgba(255,255,255,0.4);
+  letter-spacing: 1px;
+  text-transform: uppercase;
+}
+
+/* -- Book CTA -- */
+.villa-book-cta {
+  background: var(--color-accent);
+  padding: var(--space-xl) 0;
+}
+
+.cta-inner {
+  text-align: center;
+  max-width: 700px;
+  margin: 0 auto;
+}
+
+.cta-inner h2 {
+  font-size: clamp(2rem, 4vw, 3.5rem);
+  font-weight: 300;
+  color: var(--color-primary);
+  margin-bottom: 1rem;
+}
+
+.cta-inner p {
+  color: rgba(28,38,32,0.7);
+  font-size: 1.05rem;
+  margin-bottom: 2rem;
+}
+
+.cta-inner .btn-light {
+  border-color: var(--color-primary);
+  color: var(--color-primary);
+  display: inline-flex;
+  align-items: center;
+}
+
+.cta-inner .btn-light::before {
+  background-color: var(--color-primary);
+}
+
+.cta-inner .btn-light:hover {
+  color: var(--color-accent);
+}
+
+/* -- Other Villas -- */
+.other-villas {
+  background: var(--color-secondary);
+}
+
+.other-villas-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 2rem;
+}
+
+.other-villa-card {
+  display: block;
+  overflow: hidden;
+  background: #fff;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.07);
+  transition: var(--transition-smooth);
+  text-decoration: none;
+}
+
+.other-villa-card:hover {
+  box-shadow: 0 8px 40px rgba(0,0,0,0.13);
+  transform: translateY(-4px);
+}
+
+.other-villa-img-wrap {
+  overflow: hidden;
+  height: 280px;
+}
+
+.other-villa-img-wrap img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.6s cubic-bezier(0.25,1,0.5,1);
+}
+
+.other-villa-card:hover .other-villa-img-wrap img {
+  transform: scale(1.05);
+}
+
+.other-villa-info {
+  padding: 1.75rem 2rem;
+}
+
+.other-villa-info h3 {
+  font-size: 1.5rem;
+  font-weight: 300;
+  margin-bottom: 0.4rem;
+}
+
+.other-villa-info p {
+  font-size: 0.85rem;
+  color: #888;
+  letter-spacing: 0.5px;
+  margin-bottom: 1rem;
+}
+
+.other-villa-link {
+  font-size: 0.8rem;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  color: var(--color-accent);
+  font-family: var(--font-primary);
+}
+
+/* -- Reveal Animations -- */
+.reveal-title,
+.reveal-text,
+.reveal-img {
+  opacity: 0;
+  transform: translateY(30px);
+  transition: opacity 0.8s ease, transform 0.8s ease;
+}
+
+.reveal-title.active,
+.reveal-text.active,
+.reveal-img.active {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.reveal-text { transition-delay: 0.1s; }
+.reveal-img { transition-delay: 0.15s; }
+
+/* ========================================================
+   RESPONSIVE
+   ======================================================== */
+@media (max-width: 1024px) {
+  .villa-hero {
+    flex-direction: column;
+    height: auto;
+  }
+
+  .villa-hero-img {
+    width: 100%;
+    height: 60vh;
+  }
+
+  .villa-specs-overlay {
+    padding: 2.5rem 1.5rem;
+    justify-content: flex-start;
+  }
+
+  .villa-specs-box {
+    max-width: 100%;
+  }
+
+  .two-col-inner {
+    grid-template-columns: 1fr;
+    gap: 2.5rem;
+  }
+
+  .villa-two-col.reversed .two-col-inner {
+    direction: ltr;
+  }
+
+  .two-col-img {
+    aspect-ratio: 16/9;
+  }
+
+  .amenities-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .testimonials-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .other-villas-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 768px) {
+  .section-image-grid.grid {
+    grid-template-columns: 1fr;
+    grid-template-rows: auto;
+  }
+
+  .section-image-grid .main-img {
+    grid-column: 1;
+    grid-row: 1;
+  }
+
+  .section-image-grid .sub-img {
+    grid-column: 1;
+  }
+
+  .section-image-grid.grid-3 {
+    grid-template-columns: 1fr;
+  }
+
+  .amenities-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+@media (max-width: 480px) {
+  .amenities-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .specs-list {
+    grid-template-columns: 1fr 1fr;
+  }
+}

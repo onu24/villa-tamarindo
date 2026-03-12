@@ -1,0 +1,106 @@
+.header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 100;
+    transition: all 0.4s ease;
+    padding: 1.5rem 0;
+    color: var(--color-text-light);
+}
+
+.header.scrolled {
+    padding: 1rem 0;
+    color: var(--color-primary);
+    background: rgba(255, 255, 255, 0.9);
+    border-bottom: 1px solid rgba(0, 0, 0, 0.05);
+}
+
+.header-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-family: var(--font-primary);
+    font-size: 1.5rem;
+    font-weight: 300;
+    letter-spacing: 2px;
+}
+
+.nav-links {
+    display: flex;
+    gap: 2.5rem;
+    align-items: center;
+}
+
+.nav-links a {
+    font-size: 0.9rem;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    position: relative;
+}
+
+.nav-links a:not(.btn)::after {
+    content: '';
+    position: absolute;
+    bottom: -4px;
+    left: 0;
+    width: 0;
+    height: 1px;
+    background-color: currentColor;
+    transition: width 0.3s ease;
+}
+
+.nav-links a:not(.btn):hover::after {
+    width: 100%;
+}
+
+.btn-header {
+    padding: 0.6rem 1.5rem;
+    font-size: 0.8rem;
+}
+
+.header:not(.scrolled) .btn-header {
+    border-color: var(--color-text-light);
+    color: var(--color-text-light);
+}
+
+.header:not(.scrolled) .btn-header::before {
+    background-color: var(--color-text-light);
+}
+
+.header:not(.scrolled) .btn-header:hover {
+    color: var(--color-primary);
+}
+
+.menu-toggle {
+    display: none;
+    color: inherit;
+}
+
+@media (max-width: 992px) {
+    .menu-toggle {
+        display: block;
+    }
+
+    .nav-links {
+        position: absolute;
+        top: 100%;
+        left: 0;
+        width: 100%;
+        background: var(--color-surface);
+        color: var(--color-primary);
+        flex-direction: column;
+        padding: 2rem;
+        gap: 1.5rem;
+        clip-path: polygon(0 0, 100% 0, 100% 0, 0 0);
+        transition: clip-path 0.4s ease-in-out;
+    }
+
+    .nav-links.open {
+        clip-path: polygon(0 0, 100% 0, 100% 100%, 0 100%);
+        box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+    }
+}

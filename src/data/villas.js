@@ -1,0 +1,353 @@
+export const villas = {
+  noches: {
+    id: 'noches',
+    name: 'Villa Noches',
+    tagline: 'Where Modern Design Meets Tropical Paradise',
+    rooms: 8,
+    bathrooms: 9,
+    guests: 24,
+    poolSize: '18m',
+    area: '650m²',
+    heroImage: 'https://images.unsplash.com/photo-1613977257363-707ba9348227?w=1600&q=80',
+    description:
+      'Blurring the lines between indoors and outdoors, Villa Noches offers a unique way of blending with nature. The mix of natural materials, high ceilings and large windows creates a sense of openness and connection to the landscape.',
+    bookingUrl: 'https://noali-tamarindo.com/en/4875371/luxury-1001-collection',
+    sections: [
+      {
+        id: 'design',
+        title: 'Where Modern Design Meets Tropical Paradise',
+        text: 'Blurring the lines between indoors and outdoors, the villa offers a unique way of blending with nature. The mix of natural materials, high ceilings and large windows creates a sense of openness and connection to the landscape. Every corner has been thoughtfully designed to maximize natural light and cross-ventilation, keeping you cool and connected to the stunning Costa Rican environment.',
+        image: 'https://images.unsplash.com/photo-1600585154526-990dced4db0d?w=900&q=80',
+        layout: 'text-left',
+      },
+      {
+        id: 'garden',
+        title: 'Take In the Beautiful Lights of the Lush Garden',
+        text: 'Experience the stunning tropical landscape surrounding your private villa. The meticulously maintained gardens provide the perfect backdrop for relaxation and entertainment. Native flora, towering palms, and vibrant bougainvillea frame every vista, creating a living canvas that shifts beautifully from dawn to dusk.',
+        images: [
+          'https://images.unsplash.com/photo-1512917774080-9991f1c4c750?w=900&q=80',
+          'https://images.unsplash.com/photo-1523217582562-09d0def993a6?w=600&q=80',
+          'https://images.unsplash.com/photo-1464082354059-27db6ce50048?w=600&q=80',
+        ],
+        layout: 'grid',
+      },
+      {
+        id: 'outdoor',
+        title: 'All Outdoor Amenities',
+        text: `The outdoor living spaces are an extension of the villa's luxury interior. From the summer kitchen and barbecue station to the outdoor lounge and dining area, every element is designed for seamless al fresco living. Entertain guests around the fire pit, or simply unwind in the tropical breeze.`,
+        images: [
+          'https://images.unsplash.com/photo-1502005229762-cf1b2da7c5d6?w=700&q=80',
+          'https://images.unsplash.com/photo-1540518614846-9543de61cce4?w=700&q=80',
+          'https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=700&q=80',
+        ],
+        layout: 'grid-3',
+      },
+      {
+        id: 'living',
+        title: 'Share Memorable Moments in the Exceptional Living Space',
+        text: 'The grand living areas are designed for togetherness. With space that comfortably accommodates up to 24 guests, the open-plan interiors flow effortlessly to the pool terrace. The 18-meter pool is the heart of the villa, offering endless hours of aquatic enjoyment with views of the Pacific horizon.',
+        image: 'https://images.unsplash.com/photo-1616594039964-ae9021a400a0?w=900&q=80',
+        layout: 'text-right',
+      },
+      {
+        id: 'kitchen',
+        title: 'Delightfully Our Gourmet Desires',
+        text: `Whether you're cooking a quick meal or enjoying a 3-star dinner by our private chefs, the kitchen provides all the tools to please every taste. The state-of-the-art professional kitchen features premium appliances, a large island for social cooking, and a fully stocked wine cellar for refined evenings.`,
+        image: 'https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?w=900&q=80',
+        layout: 'text-left',
+      },
+      {
+        id: 'bedrooms',
+        title: 'The Perfect Place to Succumb to the Charms of Morpheus',
+        text: 'The eight bedrooms are designed to offer the perfect balance of intimacy and comfort, ensuring a serene stay for every guest. Each room features premium linens, climate control, en-suite bathrooms, and private terraces, creating a personal sanctuary within the greater villa experience.',
+        images: [
+          'https://images.unsplash.com/photo-1631049307264-da0ec9d70304?w=900&q=80',
+          'https://images.unsplash.com/photo-1615874959474-d609969a20ed?w=600&q=80',
+          'https://images.unsplash.com/photo-1540518614846-9543de61cce4?w=600&q=80',
+        ],
+        highlight: '8 Bedrooms | 9 Bathrooms',
+        layout: 'grid',
+      },
+    ],
+    amenities: [
+      { icon: 'Wifi', name: 'High-Speed WiFi' },
+      { icon: 'Wind', name: 'Air Conditioning' },
+      { icon: 'Utensils', name: 'Fully Equipped Kitchen' },
+      { icon: 'Tv', name: 'Smart TV' },
+      { icon: 'Waves', name: '18m Private Pool' },
+      { icon: 'ThermometerSun', name: 'Hot Tub' },
+      { icon: 'Flame', name: 'BBQ Grill' },
+      { icon: 'Wine', name: 'Wine Cooler' },
+      { icon: 'ShieldCheck', name: 'Safe & Security' },
+      { icon: 'Shirt', name: 'Washer & Dryer' },
+      { icon: 'Bed', name: 'Premium Linens' },
+      { icon: 'Umbrella', name: 'Beach Towels' },
+      { icon: 'Car', name: 'Parking Included' },
+      { icon: 'ChefHat', name: 'Private Chef Available' },
+      { icon: 'Dumbbell', name: 'Fitness Area' },
+      { icon: 'Camera', name: 'Concierge Service' },
+    ],
+    testimonials: [
+      {
+        quote:
+          'Beautiful home, great host, amazing assistance with planning and booking. Overall amazing stay. We will definitely be back!',
+        name: 'Saul',
+        location: 'New York, NY',
+        rating: 5,
+      },
+      {
+        quote:
+          'Villa Noches is an absolute paradise. The pool, the views, the staff — everything exceeded our expectations. A once-in-a-lifetime experience.',
+        name: 'Camille & James',
+        location: 'London, UK',
+        rating: 5,
+      },
+      {
+        quote:
+          'We hosted a family reunion here and it was flawless. The kitchen is incredible, the bedrooms are sumptuous, and the outdoor spaces are breathtaking.',
+        name: 'The Martinez Family',
+        location: 'Miami, FL',
+        rating: 5,
+      },
+      {
+        quote:
+          'From the moment we arrived, we felt like royalty. The concierge team arranged everything perfectly. Cannot recommend highly enough.',
+        name: 'Sophia',
+        location: 'Toronto, Canada',
+        rating: 5,
+      },
+    ],
+    otherVillas: ['luma', 'aya'],
+  },
+
+  luma: {
+    id: 'luma',
+    name: 'Villa Luma',
+    tagline: 'Where Light Dances with the Pacific Breeze',
+    rooms: 7,
+    bathrooms: 7,
+    guests: 20,
+    poolSize: '15m',
+    area: '580m²',
+    heroImage: 'https://images.unsplash.com/photo-1571896349842-33c89424de2d?w=1600&q=80',
+    description:
+      'Villa Luma is a sanctuary of light and warmth, where golden hour lasts forever. Perched above the Tamarindo coastline, this villa captures the very essence of coastal luxury with its airy interiors and panoramic Pacific views.',
+    bookingUrl: 'https://noali-tamarindo.com/en/4875371/luxury-1001-collection',
+    sections: [
+      {
+        id: 'design',
+        title: 'A Sanctuary of Light and Coastal Elegance',
+        text: 'Villa Luma is an ode to the golden light of Costa Rica. Designed around natural illumination, the villa features floor-to-ceiling glass walls, bleached oak interiors, and curated art that celebrates the local culture. Every room is a study in serene sophistication.',
+        image: 'https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?w=900&q=80',
+        layout: 'text-left',
+      },
+      {
+        id: 'garden',
+        title: 'Panoramic Views of the Pacific at Every Turn',
+        text: `From the infinity pool terrace to the wrap-around balconies, Villa Luma positions you perfectly to witness the drama of Pacific sunsets. The estate's elevated position offers unobstructed views across Tamarindo Bay and the verdant hills of the Guanacaste province.`,
+        images: [
+          'https://images.unsplash.com/photo-1512917774080-9991f1c4c750?w=900&q=80',
+          'https://images.unsplash.com/photo-1579547945413-497e1b99dac0?w=600&q=80',
+          'https://images.unsplash.com/photo-1447752875215-b2761acb3c5d?w=600&q=80',
+        ],
+        layout: 'grid',
+      },
+      {
+        id: 'outdoor',
+        title: 'Live Outdoors, in Utter Luxury',
+        text: 'The outdoor spaces of Villa Luma are designed for conscious relaxation. A shaded poolside lounge, a chef-grade outdoor kitchen, and a fire-pit gathering area allow for evenings filled with conversation under the Costa Rican stars.',
+        images: [
+          'https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?w=700&q=80',
+          'https://images.unsplash.com/photo-1504376379689-8d54347b26c6?w=700&q=80',
+          'https://images.unsplash.com/photo-1588880331179-bc9b93a8cb5e?w=700&q=80',
+        ],
+        layout: 'grid-3',
+      },
+      {
+        id: 'living',
+        title: 'Gather, Celebrate, and Create Memories',
+        text: 'The interiors of Villa Luma are expansive and inviting. Flowing living spaces, a dedicated media room, and a game lounge ensure that your group of up to 20 guests is always entertained. The 15-meter infinity pool seamlessly connects the indoors with the Pacific horizon.',
+        image: 'https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?w=900&q=80',
+        layout: 'text-right',
+      },
+      {
+        id: 'kitchen',
+        title: 'Culinary Excellence at Your Fingertips',
+        text: `Villa Luma's kitchen is a chef's dream. Equipped with professional-grade appliances, a spacious prep island, and a dedicated spice garden on the terrace, it's the perfect canvas for both intimate dinners and grand feasts. Our private chef service can elevate any meal into a culinary event.`,
+        image: 'https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?w=900&q=80',
+        layout: 'text-left',
+      },
+      {
+        id: 'bedrooms',
+        title: 'Rest in the Embrace of Pure Luxury',
+        text: 'Seven meticulously appointed bedrooms each tell a unique design story. From the primary suite with its private plunge pool, to the garden-view rooms with their hammock-strung terraces, every bedroom offers a world of its own. Expect handcrafted furniture, rainforest showers, and heavenly beds.',
+        images: [
+          'https://images.unsplash.com/photo-1631049307264-da0ec9d70304?w=900&q=80',
+          'https://images.unsplash.com/photo-1520250497591-112f2f40a3f4?w=600&q=80',
+          'https://images.unsplash.com/photo-1618773928121-c32242e63f39?w=600&q=80',
+        ],
+        highlight: '7 Bedrooms | 7 Bathrooms',
+        layout: 'grid',
+      },
+    ],
+    amenities: [
+      { icon: 'Wifi', name: 'High-Speed WiFi' },
+      { icon: 'Wind', name: 'Air Conditioning' },
+      { icon: 'Utensils', name: 'Gourmet Kitchen' },
+      { icon: 'Tv', name: 'Smart TV & Media Room' },
+      { icon: 'Waves', name: '15m Infinity Pool' },
+      { icon: 'ThermometerSun', name: 'Outdoor Hot Tub' },
+      { icon: 'Flame', name: 'Outdoor Kitchen & BBQ' },
+      { icon: 'Wine', name: 'Wine Cellar' },
+      { icon: 'ShieldCheck', name: 'Gated Security' },
+      { icon: 'Shirt', name: 'Laundry Service' },
+      { icon: 'Bed', name: 'Luxury Linens' },
+      { icon: 'Umbrella', name: 'Beach Gear' },
+      { icon: 'Car', name: 'Private Parking' },
+      { icon: 'ChefHat', name: 'Private Chef' },
+      { icon: 'Dumbbell', name: 'Yoga Deck' },
+      { icon: 'Camera', name: 'Concierge 24/7' },
+    ],
+    testimonials: [
+      {
+        quote:
+          'The infinity pool at sunset is the most beautiful thing I have ever seen. Villa Luma is pure magic.',
+        name: 'Isabelle & Pierre',
+        location: 'Paris, France',
+        rating: 5,
+      },
+      {
+        quote:
+          'We organized a corporate retreat here and our team still talks about it. The space is perfect for both work and play.',
+        name: 'David Chen',
+        location: 'San Francisco, CA',
+        rating: 5,
+      },
+      {
+        quote:
+          'The private chef prepared an extraordinary meal every night. The villa itself is stunning. Absolutely perfect.',
+        name: 'Elena Vasquez',
+        location: 'Barcelona, Spain',
+        rating: 5,
+      },
+    ],
+    otherVillas: ['noches', 'aya'],
+  },
+
+  aya: {
+    id: 'aya',
+    name: 'Villa Aya',
+    tagline: 'A Journey Into Serene Tropical Wellness',
+    rooms: 7,
+    bathrooms: 7,
+    guests: 20,
+    poolSize: '14m',
+    area: '540m²',
+    heroImage: 'https://images.unsplash.com/photo-1499793983690-e29da59ef1c2?w=1600&q=80',
+    description:
+      'Villa Aya is a haven of rejuvenation and natural beauty. Deeply rooted in the wellness philosophy of Costa Rica — Pura Vida — it offers a space where every element, from the forest-view meditation pavilion to the crystal-clear plunge pool, is designed to restore the body and spirit.',
+    bookingUrl: 'https://noali-tamarindo.com/en/4875371/luxury-1001-collection',
+    sections: [
+      {
+        id: 'design',
+        title: `An Immersive Retreat into Nature's Embrace`,
+        text: 'Villa Aya is conceived as a living garden. The architecture dissolves the boundary between built space and natural environment, with organic forms, reclaimed timber, and walls of living plants creating an oasis of calm. Enter and feel the world slow down.',
+        image: 'https://images.unsplash.com/photo-1600585154526-990dced4db0d?w=900&q=80',
+        layout: 'text-left',
+      },
+      {
+        id: 'garden',
+        title: 'Surrender to the Rhythms of the Rainforest',
+        text: 'Surrounded by primary rainforest, Villa Aya is alive with sound and colour. Howler monkeys, exotic birds, and the rustle of tropical leaves form a perpetual, soothing soundtrack. Private garden paths lead to hidden nooks and a meditation pavilion perched above the tree canopy.',
+        images: [
+          'https://images.unsplash.com/photo-1448375240586-882707db888b?w=900&q=80',
+          'https://images.unsplash.com/photo-1504208434309-cb69f4fe52b0?w=600&q=80',
+          'https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?w=600&q=80',
+        ],
+        layout: 'grid',
+      },
+      {
+        id: 'outdoor',
+        title: 'Open-Air Living, Reimagined',
+        text: 'The outdoor pavilions of Villa Aya are spectacular. A canopied dining terrace, a thatched-roof lounge, and a dedicated wellness deck with yoga mats and open-sky views create endless options for spending time under the Costa Rican sun and stars.',
+        images: [
+          'https://images.unsplash.com/photo-1570129477492-45c003edd2be?w=700&q=80',
+          'https://images.unsplash.com/photo-1416331108676-a22ccbe467b4?w=700&q=80',
+          'https://images.unsplash.com/photo-1590381105924-c72589b9ef3f?w=700&q=80',
+        ],
+        layout: 'grid-3',
+      },
+      {
+        id: 'living',
+        title: 'Spaces That Breathe and Inspire',
+        text: 'Inside Villa Aya, the interiors are a masterclass in mindful luxury. Handwoven textiles, earth-tone ceramics, and furniture crafted by local artisans fill the rooms with warmth and authenticity. The communal living areas are designed to foster connection and joy for groups of up to 20 guests.',
+        image: 'https://images.unsplash.com/photo-1586023492125-27b2c045efd7?w=900&q=80',
+        layout: 'text-right',
+      },
+      {
+        id: 'kitchen',
+        title: 'Farm-to-Table, at the Foot of the Jungle',
+        text: `Villa Aya's kitchen celebrates Costa Rica's incredible biodiversity. Stocked with ingredients from local farmers and our own herb garden, it is a space where healthy, vibrant cooking is a pleasure. Our private chefs specialize in both local cuisine and international fare, catering to all dietary preferences.`,
+        image: 'https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?w=900&q=80',
+        layout: 'text-left',
+      },
+      {
+        id: 'bedrooms',
+        title: 'Sleep Under the Canopy of a Thousand Stars',
+        text: 'The seven bedrooms at Villa Aya are sanctuaries of restorative sleep. Each room features custom-designed canopy beds, sensory-focused décor, and natural ventilation that fills the space with the clean air of the jungle. Retractable glass walls in some suites allow you to fall asleep to the sounds of nature.',
+        images: [
+          'https://images.unsplash.com/photo-1631049307264-da0ec9d70304?w=900&q=80',
+          'https://images.unsplash.com/photo-1555854877-bab0e564b8d5?w=600&q=80',
+          'https://images.unsplash.com/photo-1611892441796-ae6af0ec2cc8?w=600&q=80',
+        ],
+        highlight: '7 Bedrooms | 7 Bathrooms',
+        layout: 'grid',
+      },
+    ],
+    amenities: [
+      { icon: 'Wifi', name: 'High-Speed WiFi' },
+      { icon: 'Wind', name: 'Natural Ventilation & AC' },
+      { icon: 'Utensils', name: 'Organic Kitchen' },
+      { icon: 'Tv', name: 'Smart Entertainment' },
+      { icon: 'Waves', name: '14m Plunge Pool' },
+      { icon: 'ThermometerSun', name: 'Jacuzzi & Steam Room' },
+      { icon: 'Flame', name: 'Outdoor Fire Pit' },
+      { icon: 'Wine', name: 'Juice & Wine Bar' },
+      { icon: 'ShieldCheck', name: '24/7 Security' },
+      { icon: 'Shirt', name: 'Eco Laundry' },
+      { icon: 'Bed', name: 'Organic Linens' },
+      { icon: 'Umbrella', name: 'Yoga & Wellness Gear' },
+      { icon: 'Car', name: 'Private Parking' },
+      { icon: 'ChefHat', name: 'Farm-to-Table Chef' },
+      { icon: 'Dumbbell', name: 'Outdoor Fitness' },
+      { icon: 'Camera', name: 'Wellness Concierge' },
+    ],
+    testimonials: [
+      {
+        quote:
+          'Villa Aya restored my soul. The connection to nature, the peace, the incredible food — I left feeling completely reborn.',
+        name: 'Naomi Williams',
+        location: 'Sydney, Australia',
+        rating: 5,
+      },
+      {
+        quote:
+          'We brought a yoga retreat group here and it was the most perfect setting imaginable. The wellness deck at sunrise is unreal.',
+        name: 'Rina Patel',
+        location: 'London, UK',
+        rating: 5,
+      },
+      {
+        quote:
+          'If you want a truly unique, deeply connected-to-nature experience, Villa Aya is unmatched. A true gem of Costa Rica.',
+        name: 'Marco & Lucia',
+        location: 'Milan, Italy',
+        rating: 5,
+      },
+    ],
+    otherVillas: ['noches', 'luma'],
+  },
+};
+
+export const getAllVillas = () => Object.values(villas);
+export const getVillaById = (id) => villas[id] || null;

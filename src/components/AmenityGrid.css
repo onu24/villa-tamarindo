@@ -1,0 +1,47 @@
+.amenities-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+    gap: 2rem;
+    margin-top: 3rem;
+}
+
+.amenity-item {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    padding: 1.5rem;
+    background: var(--glass);
+    border: 1px solid var(--border);
+    transition: all 0.3s ease;
+}
+
+.amenity-item:hover {
+    border-color: var(--gold-faded);
+    transform: translateY(-5px);
+}
+
+.amenity-item svg {
+    color: var(--gold);
+}
+
+.amenity-item span {
+    font-weight: 500;
+    color: var(--cream);
+    letter-spacing: 0.5px;
+}
+
+@media (max-width: 480px) {
+    .amenities-grid {
+        grid-template-columns: 1fr 1fr;
+        gap: 1rem;
+    }
+    .amenity-item {
+        padding: 1rem;
+        flex-direction: column;
+        text-align: center;
+        gap: 0.5rem;
+    }
+    .amenity-item span {
+        font-size: 0.85rem;
+    }
+}
